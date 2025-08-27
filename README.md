@@ -41,7 +41,7 @@ Here is a gallery of the emulator in action, running a few classic titles.
 - *Cartridge Support*:
     - ROM-only cartridges.
     - MBC1 (Memory Bank Controller 1) for games with larger ROMs and RAM.
-- *Debugging*: Includes optional flags for printing CPU state and generating logs compatible with the Gameboy Doctor debugging tool.
+- *Debugging*: Includes optional flags for printing CPU state and generating logs compatible with the [Gameboy Doctor](https://robertheaton.com/gameboy-doctor/) debugging tool.
 
 ## Usage
 
