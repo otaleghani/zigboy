@@ -1,0 +1,9 @@
+zig-cache/
+zig-out/
+.zig-cache/
+build/
+build-*/
+docgen_tmp/
+roms/
+logs/
+tools/
