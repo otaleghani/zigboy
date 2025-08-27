@@ -18,7 +18,7 @@ Here is a gallery of the emulator in action, running a few classic titles.
 
 #### Tetris
 
-| | |
+| | | |
 | :---: | :---: | :---: | 
 | ![Tetris 1](screenshots/tetris-01.gif) | ![Tetris 2](screenshots/tetris-02.gif) | ![Tetris Animation 1](screenshots/tetris-anim-01.gif) |
 
